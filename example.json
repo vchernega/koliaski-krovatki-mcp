@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "scenario_products",
+    "arguments": {
+      "scenario": "stairs",
+      "limit": 2
+    }
+  }
+}
