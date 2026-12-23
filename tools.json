@@ -209,6 +209,7 @@
         "type": "object",
         "properties": {
           "ids": {
+            "description": "Массив из 2–5 разных числовых id из items ответа search_products. Сохраняйте порядок. Ссылки и артикулы не подходят.",
             "type": "array",
             "minItems": 2,
             "maxItems": 5,
